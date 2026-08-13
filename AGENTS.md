@@ -13,11 +13,8 @@ For all limits and quotas, retrieve from the product's `/platform/limits/` page.
 
 | Command | Purpose |
 |---------|---------|
-| `npx wrangler dev` | Local development |
+| `npx wrangler dev` | Local development (builds the Rust worker via `worker-build` first) |
 | `npx wrangler deploy` | Deploy to Cloudflare |
-| `npx wrangler types` | Generate TypeScript types |
-
-Run `wrangler types` after changing bindings in wrangler.jsonc.
 
 ## Node.js Compatibility
 

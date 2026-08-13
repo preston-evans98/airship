@@ -5,8 +5,12 @@
 {
 	"$schema": "node_modules/wrangler/config-schema.json",
 	"name": "airship-account",
-	"main": "src/index.ts",
+	"main": "build/index.js",
 	"compatibility_date": "2026-08-12",
+	"build": {
+		"command": "worker-build --release"
+		// "command": "cargo install -q \"worker-build@^0.8\" && worker-build --release"
+	},
 	"migrations": [
 		{
 			"new_sqlite_classes": [
